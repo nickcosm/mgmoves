@@ -37,13 +37,13 @@ const background = home
 			/>
 		</div>
 		<main id="main-content" tabindex="-1">
-			<div class="sidebar fixed top-3 left-3 z-10 md:w-1/3 p-4 bg-[#000000] scheme-dark right-3 rounded-lg border-2 border-black">
+			<div class="sidebar overflow-auto relative top-3 mr-3 left-3 z-10 md:w-1/3 p-4 bg-[#000000] scheme-dark right-3 rounded-lg border-2 border-black">
 				<Header />
 				<Navigation />
 				<slot />
 			</div>
 		</main>
-		<footer class="fixed bottom-3 z-10 p-4 bg-[#000000] scheme-dark right-3 rounded-lg border-2 border-black">
+		<footer class="md:fixed relative mb-3 mr-3 bottom-3 z-10 p-4 bg-[#000000] scheme-dark right-3 rounded-lg border-2 border-black">
 			<p class="text-xs">Site by <a href="https://nickcosmo.net" target="_blank">Cosmo</a></p>
 		</footer>
 	</body>
