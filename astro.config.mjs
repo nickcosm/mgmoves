@@ -10,8 +10,15 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://mgmoves.co.uk/'
-  integrations: [react(), markdoc(), keystatic(),sitemap()],
+  site: 'https://mgmoves.co.uk/',
+  integrations: [react(), markdoc(), keystatic(), sitemap({
+    customPages: [
+      '/',
+      'https://mgmoves.co.uk/services',
+      'https://mgmoves.co.uk/contact',
+      'https://mgmoves.co.uk/coverage'
+    ],
+  })],
   output: 'server',
   adapter: netlify({
     edgeMiddleware: false,
