@@ -13,7 +13,7 @@ export default defineConfig({
   site: 'https://mgmoves.co.uk/',
   integrations: [react(), markdoc(), keystatic(), sitemap({
     customPages: [
-      '/',
+      'https://mgmoves.co.uk/',
       'https://mgmoves.co.uk/services',
       'https://mgmoves.co.uk/contact',
       'https://mgmoves.co.uk/coverage'
