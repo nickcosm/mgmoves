@@ -20,6 +20,9 @@ a.logo {
     font-style: normal;
     font-size: 2rem;
 }
+a:hover {
+    text-decoration: underline;
+}
 .red {
     color: red;
 }

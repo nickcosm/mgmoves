@@ -6,10 +6,12 @@ import markdoc from '@astrojs/markdoc';
 import keystatic from '@keystatic/astro';
 import tailwindcss from '@tailwindcss/vite';
 import netlify from '@astrojs/netlify';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  integrations: [react(), markdoc(), keystatic()],
+  site: 'https://mgmoves.co.uk/'
+  integrations: [react(), markdoc(), keystatic(),sitemap()],
   output: 'server',
   adapter: netlify({
     edgeMiddleware: false,
