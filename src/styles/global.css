@@ -20,9 +20,37 @@ a.logo {
     font-style: normal;
     font-size: 2rem;
 }
-a:hover {
-    text-decoration: underline;
+/* Base link styling */
+a {
+  color: #e5e5e5;
 }
+
+/* Header links: clean at rest, underlined on hover/focus */
+header a {
+  text-decoration: none;
+}
+
+header a:hover,
+header a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Main links: underlined at rest, distinct style change on hover/focus */
+main a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+main a:hover,
+main a:focus-visible {
+  /* Keep the underline, just make it thicker, or swap for a background */
+  /*text-decoration-thickness: 3px; */
+  /* Optional alternative: invert colors on hover for a strong non-color cue */
+  background-color: #e5e5e5; color: #000000; text-decoration: none; 
+}
+
 .red {
     color: red;
 }
@@ -127,21 +155,9 @@ article p {
     margin-bottom: 1rem;
     line-height: 1.65rem;
 }
-article a {
-    text-decoration: underline;
-}
-article a:hover {
-    text-decoration: none;
-}
 a[target="_blank"]::after {
   content: " ↗";
   font-size: 0.8em;
-}
-main a:hover,
-main a:focus-visible {
-  text-decoration: none;
-  outline: 2px solid #e5e5e5;
-  outline-offset: 2px;
 }
 .sr-only {
   position: absolute;
