@@ -137,6 +137,12 @@ a[target="_blank"]::after {
   content: " ↗";
   font-size: 0.8em;
 }
+main a:hover,
+main a:focus-visible {
+  text-decoration: none;
+  outline: 2px solid #e5e5e5;
+  outline-offset: 2px;
+}
 .sr-only {
   position: absolute;
   width: 1px;
