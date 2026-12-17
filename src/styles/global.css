@@ -100,7 +100,7 @@ ul {
     width: auto;
     height: auto;
     transform: translateX(-50%);
-    outline: 2px solid #000;
+    outline: 2px solid #fff;
 }
 .page-layout {
     flex-grow: 1;
