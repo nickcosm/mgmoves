@@ -95,12 +95,18 @@ ul {
     text-decoration: underline;
 }
 .skip-link:focus {
+    position: fixed;
+    top: 12px;
     left: 50%;
-    top: 0;
+    transform: translateX(-50%);
     width: auto;
     height: auto;
-    transform: translateX(-50%);
-    outline: 2px solid #fff;
+    overflow: visible;
+    
+    /* Dual-tone ring for 1.4.11 Non-text Contrast */
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #000, 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 .page-layout {
     flex-grow: 1;
