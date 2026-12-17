@@ -35,6 +35,12 @@ header a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+header a:focus-visible,
+footer a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #000, 0 4px 12px rgba(0, 0, 0, 0.5);
+}
 
 /* Main links: underlined at rest, distinct style change on hover/focus */
 main a {
@@ -50,7 +56,6 @@ main a:focus-visible {
   /* Optional alternative: invert colors on hover for a strong non-color cue */
   background-color: #e5e5e5; color: #000000; text-decoration: none; 
 }
-
 .red {
     color: red;
 }
